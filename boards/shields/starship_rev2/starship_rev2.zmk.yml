@@ -1,0 +1,12 @@
+file_format: "1"
+id: starship_rev2
+name: Starship Rev.2
+type: shield
+url: https://github.com/rien-et-la-reine/starship-rev2
+requires: [pro_micro]
+features:
+  - keys
+  - studio
+siblings:
+  - starship_rev2_left
+  - starship_rev2_right

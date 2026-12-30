@@ -1,0 +1,24 @@
+#include "starship_rev2.dtsi"
+
+&kscan0 {
+    input-gpios
+        = <&pro_micro  8 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // W          P1.04  S213
+        , <&pro_micro  6 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // E          P1.00  S214
+        , <&pro_micro  3 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // R          P0.20  S215
+        , <&pro_micro  2 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // T          P0.17  S216
+        , <&pro_micro 15 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // Q          P1.13  S204
+        , <&pro_micro 21 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // S          P0.31  S206
+        , <&pro_micro  5 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // D          P0.24  S208
+        , <&pro_micro  9 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // F          P1.06  S210
+        , <&pro_micro  7 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // G          P0.11  S212
+        , <&pro_micro 20 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // Minus      P0.29  S201
+        , <&pro_micro 18 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // A          P1.15  S203
+        , <&pro_micro 14 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // X          P1.11  S205
+        , <&pro_micro 16 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // C          P0.10  S207
+        , <&pro_micro  4 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // V          P0.22  S209
+        , <&pro_micro 10 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // B          P0.09  S211
+        , <&pro_micro 19 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // Z          P0.02  S218
+        , <&pro_micro  1 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // Space      P0.06  S322
+        , <&pro_micro  0 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // Tab        P0.08  S323
+        ;
+};

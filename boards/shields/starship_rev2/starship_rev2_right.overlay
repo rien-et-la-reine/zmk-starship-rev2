@@ -1,0 +1,28 @@
+#include "starship_rev2.dtsi"
+
+&default_transform {
+    col-offset = <18>;
+};
+
+&kscan0 {
+    input-gpios
+        = <&pro_micro 21 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // Y          P0.31  S416
+        , <&pro_micro 18 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // U          P1.15  S415
+        , <&pro_micro 20 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // I          P0.29  S414
+        , <&pro_micro 16 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // O          P0.10  S413
+        , <&pro_micro 14 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // H          P1.11  S412
+        , <&pro_micro 15 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // J          P1.13  S410
+        , <&pro_micro 10 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // K          P0.09  S408
+        , <&pro_micro  8 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // L          P1.04  S406
+        , <&pro_micro  7 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // P          P0.11  S404
+        , <&pro_micro 19 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // N          P0.02  S411
+        , <&pro_micro  9 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // M          P1.06  S409
+        , <&pro_micro  0 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // Comma      P0.08  S407
+        , <&pro_micro  4 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // Dot        P0.22  S405
+        , <&pro_micro  6 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // Semicolon  P1.00  S403
+        , <&pro_micro  3 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // Quote      P0.20  S401
+        , <&pro_micro  5 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // Slash      P0.24  S418
+        , <&pro_micro  1 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // Backspace  P0.06  S522
+        , <&pro_micro  2 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>  // Enter      P0.17  S523
+        ;
+};

@@ -1,0 +1,48 @@
+#include <physical_layouts.dtsi>
+
+/ {
+    // Key positions measured from starship.kicad_pcb. The halves are shown closer together than they are drawn there.
+    starship_rev2_layout: starship_rev2_layout {
+        compatible = "zmk,physical-layout";
+        display-name = "Default";
+
+        keys  //                   w   h    x    y      rot   rx   ry
+            = <&key_physical_attrs 100 100  200   29       0    0    0>  // W
+            , <&key_physical_attrs 100 100  300    3       0    0    0>  // E
+            , <&key_physical_attrs 100 100  400   29       0    0    0>  // R
+            , <&key_physical_attrs 100 100  500   40       0    0    0>  // T
+            , <&key_physical_attrs 100 100 1074   37       0    0    0>  // Y
+            , <&key_physical_attrs 100 100 1174   26       0    0    0>  // U
+            , <&key_physical_attrs 100 100 1274    0       0    0    0>  // I
+            , <&key_physical_attrs 100 100 1374   26       0    0    0>  // O
+            , <&key_physical_attrs 100 100  100  145       0    0    0>  // Q
+            , <&key_physical_attrs 100 100  200  129       0    0    0>  // S
+            , <&key_physical_attrs 100 100  300  103       0    0    0>  // D
+            , <&key_physical_attrs 100 100  400  129       0    0    0>  // F
+            , <&key_physical_attrs 100 100  500  140       0    0    0>  // G
+            , <&key_physical_attrs 100 100 1074  137       0    0    0>  // H
+            , <&key_physical_attrs 100 100 1174  126       0    0    0>  // J
+            , <&key_physical_attrs 100 100 1274  100       0    0    0>  // K
+            , <&key_physical_attrs 100 100 1374  126       0    0    0>  // L
+            , <&key_physical_attrs 100 100 1474  142       0    0    0>  // P
+            , <&key_physical_attrs 100 100    0  256       0    0    0>  // Minus
+            , <&key_physical_attrs 100 100  100  245       0    0    0>  // A
+            , <&key_physical_attrs 100 100  200  229       0    0    0>  // X
+            , <&key_physical_attrs 100 100  300  203       0    0    0>  // C
+            , <&key_physical_attrs 100 100  400  229       0    0    0>  // V
+            , <&key_physical_attrs 100 100  500  240       0    0    0>  // B
+            , <&key_physical_attrs 100 100 1074  237       0    0    0>  // N
+            , <&key_physical_attrs 100 100 1174  226       0    0    0>  // M
+            , <&key_physical_attrs 100 100 1274  200       0    0    0>  // Comma
+            , <&key_physical_attrs 100 100 1374  226       0    0    0>  // Dot
+            , <&key_physical_attrs 100 100 1474  242       0    0    0>  // Semicolon
+            , <&key_physical_attrs 100 100 1574  253       0    0    0>  // Quote
+            , <&key_physical_attrs 100 100  100  345       0    0    0>  // Z
+            , <&key_physical_attrs 100 100 1474  342       0    0    0>  // Slash
+            , <&key_physical_attrs 150 100  592  434 (-5000)  667  484>  // Space
+            , <&key_physical_attrs 150 100  940  431    5000 1015  481>  // Backspace
+            , <&key_physical_attrs 200 100  627  518 (-5000)  727  568>  // Tab
+            , <&key_physical_attrs 200 100  854  514    5000  954  564>  // Enter
+            ;
+    };
+};

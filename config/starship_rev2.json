@@ -1,0 +1,47 @@
+{
+  "id": "starship_rev2",
+  "name": "Starship Rev.2",
+  "layouts": {
+    "LAYOUT": {
+      "layout": [
+        {"label": "W", "row": 0, "col": 2, "x": 2.0, "y": 0.29},
+        {"label": "E", "row": 0, "col": 3, "x": 3.0, "y": 0.03},
+        {"label": "R", "row": 0, "col": 4, "x": 4.0, "y": 0.29},
+        {"label": "T", "row": 0, "col": 5, "x": 5.0, "y": 0.4},
+        {"label": "Y", "row": 0, "col": 6, "x": 10.74, "y": 0.37},
+        {"label": "U", "row": 0, "col": 7, "x": 11.74, "y": 0.26},
+        {"label": "I", "row": 0, "col": 8, "x": 12.74, "y": 0.0},
+        {"label": "O", "row": 0, "col": 9, "x": 13.74, "y": 0.26},
+        {"label": "Q", "row": 1, "col": 1, "x": 1.0, "y": 1.45},
+        {"label": "S", "row": 1, "col": 2, "x": 2.0, "y": 1.29},
+        {"label": "D", "row": 1, "col": 3, "x": 3.0, "y": 1.03},
+        {"label": "F", "row": 1, "col": 4, "x": 4.0, "y": 1.29},
+        {"label": "G", "row": 1, "col": 5, "x": 5.0, "y": 1.4},
+        {"label": "H", "row": 1, "col": 6, "x": 10.74, "y": 1.37},
+        {"label": "J", "row": 1, "col": 7, "x": 11.74, "y": 1.26},
+        {"label": "K", "row": 1, "col": 8, "x": 12.74, "y": 1.0},
+        {"label": "L", "row": 1, "col": 9, "x": 13.74, "y": 1.26},
+        {"label": "P", "row": 1, "col": 10, "x": 14.74, "y": 1.42},
+        {"label": "Minus", "row": 2, "col": 0, "x": 0.0, "y": 2.56},
+        {"label": "A", "row": 2, "col": 1, "x": 1.0, "y": 2.45},
+        {"label": "X", "row": 2, "col": 2, "x": 2.0, "y": 2.29},
+        {"label": "C", "row": 2, "col": 3, "x": 3.0, "y": 2.03},
+        {"label": "V", "row": 2, "col": 4, "x": 4.0, "y": 2.29},
+        {"label": "B", "row": 2, "col": 5, "x": 5.0, "y": 2.4},
+        {"label": "N", "row": 2, "col": 6, "x": 10.74, "y": 2.37},
+        {"label": "M", "row": 2, "col": 7, "x": 11.74, "y": 2.26},
+        {"label": "Comma", "row": 2, "col": 8, "x": 12.74, "y": 2.0},
+        {"label": "Dot", "row": 2, "col": 9, "x": 13.74, "y": 2.26},
+        {"label": "Semicolon", "row": 2, "col": 10, "x": 14.74, "y": 2.42},
+        {"label": "Quote", "row": 2, "col": 11, "x": 15.74, "y": 2.53},
+        {"label": "Z", "row": 3, "col": 1, "x": 1.0, "y": 3.45},
+        {"label": "Slash", "row": 3, "col": 10, "x": 14.74, "y": 3.42},
+        {"label": "Space", "row": 4, "col": 5, "x": 5.92, "y": 4.34, "w": 1.5, "r": -50.0, "rx": 6.67, "ry": 4.84},
+        {"label": "Backspace", "row": 4, "col": 6, "x": 9.4, "y": 4.31, "w": 1.5, "r": 50.0, "rx": 10.15, "ry": 4.81},
+        {"label": "Tab", "row": 5, "col": 5, "x": 6.27, "y": 5.18, "w": 2.0, "r": -50.0, "rx": 7.27, "ry": 5.68},
+        {"label": "Enter", "row": 5, "col": 6, "x": 8.54, "y": 5.14, "w": 2.0, "r": 50.0, "rx": 9.54, "ry": 5.64}
+      ]
+    }
+  },
+  "sensors": []
+}
