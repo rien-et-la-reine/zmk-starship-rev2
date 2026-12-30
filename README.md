@@ -18,7 +18,8 @@ For each half:
 1.  Connect it over USB.
 2.  Double click its reset button. It should show up as a USB drive.
 3.  Copy the matching `.uf2` file onto it: `starship_rev2_left` or `starship_rev2_right` (or `settings_reset`).
-3a. If reflashing flash with `settings_reset` on both halves first.
+
+If reflashing flash with `settings_reset` on both halves first.
 
 The left half is central, right is peripheral, might add a dongle later, not sure yet.
 
