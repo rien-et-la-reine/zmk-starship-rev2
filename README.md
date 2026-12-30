@@ -28,3 +28,7 @@ These builds are for the nice!nano v2. For a v1, change `nice_nano_v2` to `nice_
 ## ZMK Studio
 
 The left half is built with [ZMK Studio](https://zmk.studio) support. The unlock key is on the `num` layer, on the right half's outermost key (`'` on the base layer).
+
+## License
+
+[MIT](LICENSE)

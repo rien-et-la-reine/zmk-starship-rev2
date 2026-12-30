@@ -1,3 +1,9 @@
+/*
+ * Copyright (c) 2026 Harsh Patel
+ *
+ * SPDX-License-Identifier: MIT
+ */
+
 #include <physical_layouts.dtsi>
 
 / {
